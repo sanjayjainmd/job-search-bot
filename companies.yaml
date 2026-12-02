@@ -130,3 +130,30 @@ companies:
   - { name: "Reducto", ats: ashby, slug: reducto }  # 38 roles
   - { name: "Hud", ats: ashby, slug: hud }  # 39 roles
   - { name: "Roboflow", ats: ashby, slug: roboflow }  # 39 roles
+
+  # --- discovered from newsletters, 2026-12-02 ---
+  - { name: "Reflex", ats: greenhouse, slug: reflex }  # 2 roles
+  - { name: "Deepnote", ats: ashby, slug: deepnote }  # 3 roles
+  - { name: "Vals AI", ats: ashby, slug: vals-ai }  # 5 roles
+  - { name: "Nuance Labs", ats: greenhouse, slug: nuancelabs }  # 6 roles
+  - { name: "PlanetScale", ats: greenhouse, slug: planetscale }  # 6 roles
+  - { name: "Zensors", ats: ashby, slug: zensors }  # 6 roles
+  - { name: "Sweep", ats: ashby, slug: sweep }  # 7 roles
+  - { name: "Varick Agents", ats: ashby, slug: varick-agents }  # 8 roles
+  - { name: "CloudZero", ats: ashby, slug: cloudzero }  # 10 roles
+  - { name: "Cloudinary", ats: lever, slug: cloudinary }  # 10 roles
+  - { name: "Emerald AI", ats: ashby, slug: emerald-ai }  # 10 roles
+  - { name: "Hive", ats: greenhouse, slug: hive }  # 10 roles
+  - { name: "Infisical", ats: ashby, slug: infisical }  # 10 roles
+  - { name: "Semgrep", ats: ashby, slug: semgrep }  # 13 roles
+  - { name: "Inworld AI", ats: ashby, slug: inworld-ai }  # 15 roles
+  - { name: "Alchemy", ats: ashby, slug: alchemy }  # 17 roles
+  - { name: "Databento", ats: greenhouse, slug: databento }  # 17 roles
+  - { name: "DatologyAI", ats: ashby, slug: datologyai }  # 18 roles
+  - { name: "Astronomer", ats: ashby, slug: astronomer }  # 23 roles
+  - { name: "Chai Discovery", ats: ashby, slug: chaidiscovery }  # 23 roles
+  - { name: "River AI", ats: greenhouse, slug: riverai }  # 23 roles
+  - { name: "Replit", ats: ashby, slug: replit }  # 39 roles
+  - { name: "Physical Intelligence", ats: ashby, slug: physicalintelligence }  # 45 roles
+  - { name: "Modal Labs", ats: ashby, slug: modal }  # 53 roles
+  - { name: "Cribl", ats: greenhouse, slug: cribl }  # 72 roles
