@@ -157,3 +157,18 @@ companies:
   - { name: "Physical Intelligence", ats: ashby, slug: physicalintelligence }  # 45 roles
   - { name: "Modal Labs", ats: ashby, slug: modal }  # 53 roles
   - { name: "Cribl", ats: greenhouse, slug: cribl }  # 72 roles
+
+  # --- discovered from newsletters, 2026-12-04 ---
+  - { name: "Circleback", ats: ashby, slug: circleback }  # 9 roles
+  - { name: "Wafer AI", ats: ashby, slug: wafer }  # 10 roles
+  - { name: "Offchain Labs", ats: lever, slug: offchainlabs }  # 11 roles
+  - { name: "Lithic", ats: greenhouse, slug: lithic }  # 12 roles
+  - { name: "Amperity", ats: greenhouse, slug: amperity }  # 15 roles
+  - { name: "AssemblyAI", ats: greenhouse, slug: assemblyai }  # 17 roles
+  - { name: "Uncountable", ats: ashby, slug: uncountable }  # 30 roles
+  - { name: "Turing", ats: greenhouse, slug: turing }  # 31 roles
+  - { name: "Decagon", ats: ashby, slug: decagon }  # 91 roles
+  - { name: "Cohere", ats: ashby, slug: cohere }  # 114 roles
+  - { name: "Cognition", ats: ashby, slug: cognition }  # 127 roles
+  - { name: "Cognition Technologies", ats: ashby, slug: cognition }  # 127 roles
+  - { name: "OpenAI", ats: ashby, slug: openai }  # 883 roles
