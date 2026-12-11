@@ -172,3 +172,27 @@ companies:
   - { name: "Cognition", ats: ashby, slug: cognition }  # 127 roles
   - { name: "Cognition Technologies", ats: ashby, slug: cognition }  # 127 roles
   - { name: "OpenAI", ats: ashby, slug: openai }  # 883 roles
+
+  # --- discovered from newsletters, 2026-12-11 ---
+  - { name: "Recall AI", ats: greenhouse, slug: recall }  # 2 roles
+  - { name: "Eon", ats: ashby, slug: eon }  # 8 roles
+  - { name: "Antimetal", ats: ashby, slug: antimetal }  # 9 roles
+  - { name: "Raindrop", ats: ashby, slug: raindrop }  # 9 roles
+  - { name: "Hanover Park", ats: ashby, slug: hanover-park }  # 10 roles
+  - { name: "Airtable", ats: greenhouse, slug: airtable }  # 11 roles
+  - { name: "Remanence", ats: ashby, slug: remanence }  # 11 roles
+  - { name: "Extend", ats: greenhouse, slug: extend }  # 13 roles
+  - { name: "Momentic", ats: greenhouse, slug: momentic }  # 13 roles
+  - { name: "Noeri", ats: ashby, slug: noeri }  # 14 roles
+  - { name: "Dimensional", ats: ashby, slug: dimensional }  # 15 roles
+  - { name: "Nebuly", ats: ashby, slug: nebuly }  # 15 roles
+  - { name: "Enterpret", ats: greenhouse, slug: enterpret }  # 16 roles
+  - { name: "Minerva", ats: ashby, slug: minerva }  # 19 roles
+  - { name: "AIUC", ats: ashby, slug: aiuc }  # 21 roles
+  - { name: "Human Archive", ats: ashby, slug: humanarchive }  # 25 roles
+  - { name: "Amca", ats: ashby, slug: amca }  # 31 roles
+  - { name: "TensorWave", ats: ashby, slug: tensorwave }  # 42 roles
+  - { name: "ScaleOps", ats: greenhouse, slug: scaleops }  # 56 roles
+  - { name: "Panthalassa", ats: greenhouse, slug: panthalassa }  # 57 roles
+  - { name: "Plaid", ats: ashby, slug: plaid }  # 142 roles
+  - { name: "Stripe", ats: greenhouse, slug: stripe }  # 726 roles
