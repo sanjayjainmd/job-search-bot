@@ -196,3 +196,13 @@ companies:
   - { name: "Panthalassa", ats: greenhouse, slug: panthalassa }  # 57 roles
   - { name: "Plaid", ats: ashby, slug: plaid }  # 142 roles
   - { name: "Stripe", ats: greenhouse, slug: stripe }  # 726 roles
+
+  # --- discovered from newsletters, 2026-12-12 ---
+  - { name: "Nunchux", ats: ashby, slug: nunchux }  # 1 roles
+  - { name: "Daylight", ats: greenhouse, slug: daylight }  # 5 roles
+  - { name: "Tacit Labs", ats: ashby, slug: tacit-labs }  # 6 roles
+  - { name: "Formal", ats: ashby, slug: formal }  # 11 roles
+  - { name: "Bay", ats: ashby, slug: bay }  # 13 roles
+  - { name: "Delos Data", ats: ashby, slug: delos-data }  # 15 roles
+  - { name: "Mavria", ats: ashby, slug: mavria }  # 16 roles
+  - { name: "Inferact", ats: ashby, slug: inferact }  # 36 roles
