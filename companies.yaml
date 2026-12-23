@@ -206,3 +206,24 @@ companies:
   - { name: "Delos Data", ats: ashby, slug: delos-data }  # 15 roles
   - { name: "Mavria", ats: ashby, slug: mavria }  # 16 roles
   - { name: "Inferact", ats: ashby, slug: inferact }  # 36 roles
+
+  # --- discovered from newsletters, 2026-12-23 ---
+  - { name: "SafeWorld", ats: ashby, slug: safeworld }  # 1 roles
+  - { name: "Ampersand", ats: ashby, slug: ampersand }  # 7 roles
+  - { name: "Inco AI", ats: ashby, slug: inco }  # 9 roles
+  - { name: "Kernel", ats: ashby, slug: kernel }  # 11 roles
+  - { name: "Baselayer", ats: greenhouse, slug: baselayer }  # 15 roles
+  - { name: "LiteLLM", ats: ashby, slug: litellm }  # 18 roles
+  - { name: "Architect Labs", ats: ashby, slug: architect }  # 24 roles
+  - { name: "Standard Bots", ats: ashby, slug: standardbots }  # 24 roles
+  - { name: "Endor Labs", ats: greenhouse, slug: endorlabs }  # 32 roles
+  - { name: "Sentry", ats: ashby, slug: sentry }  # 32 roles
+  - { name: "Hercules", ats: ashby, slug: hercules }  # 33 roles
+  - { name: "New Relic", ats: greenhouse, slug: newrelic }  # 38 roles
+  - { name: "Giga Energy", ats: ashby, slug: giga-energy }  # 52 roles
+  - { name: "Benchling", ats: ashby, slug: benchling }  # 56 roles
+  - { name: "Vercel", ats: greenhouse, slug: vercel }  # 81 roles
+  - { name: "Temporal", ats: ashby, slug: temporal }  # 98 roles
+  - { name: "Base Power", ats: ashby, slug: base-power }  # 215 roles
+  - { name: "ClickHouse", ats: ashby, slug: clickhouse }  # 229 roles
+  - { name: "MongoDB", ats: greenhouse, slug: mongodb }  # 445 roles
