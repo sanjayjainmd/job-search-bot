@@ -227,3 +227,17 @@ companies:
   - { name: "Base Power", ats: ashby, slug: base-power }  # 215 roles
   - { name: "ClickHouse", ats: ashby, slug: clickhouse }  # 229 roles
   - { name: "MongoDB", ats: greenhouse, slug: mongodb }  # 445 roles
+
+  # --- discovered from newsletters, 2026-12-24 ---
+  - { name: "Socket", ats: greenhouse, slug: socket }  # 1 roles
+  - { name: "Netlify", ats: greenhouse, slug: netlify }  # 2 roles
+  - { name: "Runta", ats: ashby, slug: runta }  # 4 roles
+  - { name: "Sonder", ats: ashby, slug: sonder }  # 4 roles
+  - { name: "Manifest", ats: greenhouse, slug: manifest }  # 5 roles
+  - { name: "Embo", ats: ashby, slug: embo }  # 9 roles
+  - { name: "Valkryn", ats: ashby, slug: valkryn }  # 13 roles
+  - { name: "Gimlet Labs", ats: ashby, slug: gimlet }  # 22 roles
+  - { name: "Arena", ats: ashby, slug: arena }  # 24 roles
+  - { name: "Thinking Machines", ats: ashby, slug: thinkingmachines }  # 54 roles
+  - { name: "Northwood Space", ats: ashby, slug: northwoodspace }  # 73 roles
+  - { name: "Fivetran", ats: greenhouse, slug: fivetran }  # 170 roles
