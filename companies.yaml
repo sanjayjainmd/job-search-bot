@@ -241,3 +241,6 @@ companies:
   - { name: "Thinking Machines", ats: ashby, slug: thinkingmachines }  # 54 roles
   - { name: "Northwood Space", ats: ashby, slug: northwoodspace }  # 73 roles
   - { name: "Fivetran", ats: greenhouse, slug: fivetran }  # 170 roles
+
+  # --- discovered from newsletters, 2026-12-27 ---
+  - { name: "Surge AI", ats: ashby, slug: surge-ai }  # 35 roles
